@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKYWARD — Ember Coast Trials</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0b1622; }
+  #game { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback {
+    position: fixed; inset: 0; display: none; place-items: center;
+    color: #dcecf7; font: 16px/1.5 system-ui, sans-serif; text-align: center; padding: 2rem;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="SKYWARD flight game canvas"></canvas>
+<div id="fallback"><p>SKYWARD needs JavaScript and canvas to fly.<br>Please open it in a desktop browser with JavaScript enabled.</p></div>
+<noscript><style>#fallback{display:grid}</style></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
